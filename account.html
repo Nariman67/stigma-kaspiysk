@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ru" data-season="newyear">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBF7EF">
+<title>Личный кабинет | Стигма Каспийск</title>
+<meta name="description" content="Заказы и записи в центр охраны зрения «Стигма».">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Стигма Каспийск">
+<meta property="og:title" content="Личный кабинет | Стигма Каспийск">
+<meta property="og:description" content="Заказы и записи в центр охраны зрения «Стигма».">
+<meta property="og:url" content="https://nariman67.github.io/stigma-kaspiysk/account.html">
+<meta property="og:image" content="https://nariman67.github.io/stigma-kaspiysk/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Очки на молочном фоне и знак Стигмы">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=new Date(),m=d.getMonth(),q=new URLSearchParams(location.search).get('season'),s;try{if(q)sessionStorage.setItem('season',q);s=sessionStorage.getItem('season')}catch(e){s=q}document.documentElement.dataset.season=s==='plain'||s==='newyear'?s:(m===11||(m===0&&d.getDate()<=14)?'newyear':'plain')})()</script>
+<link rel="icon" type="image/png" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=d89ebc32">
+<link rel="stylesheet" href="assets/pages.css?v=de5ed5ed">
+<link rel="stylesheet" href="assets/newyear.css?v=0f8ca583">
+</head>
+<body>
+<canvas id="snow" class="ny-only" aria-hidden="true"></canvas>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>Каспийск · ежедневно 09:00–19:00</span>
+    <span class="ny-count" data-ny></span>
+    <a href="tel:+79382015558">+7 938 201-55-58</a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <div class="m-left">
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-search aria-label="Поиск по каталогу">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+    <nav class="nav nav-left" id="main-nav" aria-label="Разделы">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги центра</a>
+      <a href="index.html#doctors">Врачи</a>
+      <a href="kids.html">Детям</a>
+      <a href="index.html#about">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Стигма Каспийск, центр охраны зрения, на главную">
+      <img src="assets/logo-gold.webp" width="62" height="43" alt="">
+      <span><b>СТИГМА</b><br><small>ЦЕНТР ОХРАНЫ ЗРЕНИЯ</small></span>
+    </a>
+    <div class="nav nav-right">
+      <button class="icon-btn" type="button" data-search aria-label="Поиск по каталогу">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="pill acc ym-hide-content" href="account.html" data-acc aria-label="Личный кабинет" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="acc-ava" data-acc-ava aria-hidden="true"></span><span class="label" data-acc-name>Кабинет</span>
+      </a>
+      <a class="pill bag" href="catalog.html?bag=1" data-bag aria-label="Корзина">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="label">Корзина</span><span class="pill-count">0</span>
+      </a>
+    </div>
+  </div>
+  <div class="wrap search-bar">
+    <form action="catalog.html" role="search">
+      <label class="sr-only" for="q">Поиск по каталогу</label>
+      <input class="ym-disable-keys" id="q" name="q" type="search" placeholder="Оправа, линзы, бренд" autocomplete="off">
+      <button type="submit">Найти</button>
+    </form>
+  </div>
+  <nav class="catnav" aria-label="Каталог">
+    <a href="catalog.html#frames">Оправы</a>
+    <a href="catalog.html#sun">Солнцезащитные</a>
+    <a href="catalog.html#contacts">Контактные линзы</a>
+    <a href="catalog.html#lenses">Очковые линзы</a>
+    <a href="catalog.html#accessories">Аксессуары</a>
+    <a href="catalog.html#gifts" class="ny-only">✦ Подарки</a>
+  </nav>
+  <div class="garland ny-only" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+<section class="page-hero">
+  <div class="hero-deco left ny-only" aria-hidden="true"></div>
+  <div class="hero-deco right ny-only" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow" id="cab-brow">Личный кабинет</p>
+    <h1 id="cab-title">Мой кабинет</h1>
+    <p class="lead" id="cab-lead">Баллы, заказы и записи в одном месте</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="auth" id="auth">
+    <img src="assets/logo-gold.webp" alt="">
+    <p class="auth-note" data-auth-note hidden></p>
+    <div class="auth-pick" data-pick hidden><small data-pick-kind></small><b data-pick-when></b><button class="btn-text" type="button" data-go="repick">Изменить</button></div>
+    <h2 data-auth-title>Вход или регистрация</h2>
+
+    <div class="auth-step" data-step="start">
+      <p>Введите номер, пришлём код в СМС</p>
+      <label class="phone-input"><span>+7</span><input id="auth-phone" type="tel" inputmode="numeric" maxlength="18" placeholder="900 123-45-67" autocomplete="tel-national" aria-label="Номер телефона без +7"></label>
+      <button class="btn btn-gold" type="button" data-go="sms"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>Получить код</button>
+      <div class="or">или войти через</div>
+      <div class="auth-ways">
+        <button class="btn btn-max" type="button" data-go="max">MAX</button>
+        <button class="btn btn-ya" type="button" data-go="yandex">Яндекс&nbsp;ID</button>
+        <button class="btn btn-ya" type="button" data-go="to-mail">Почту</button>
+      </div>
+      <p class="small">Продолжая, вы принимаете <a href="privacy.html">политику конфиденциальности</a></p>
+    </div>
+
+    <div class="auth-step" data-step="phone" hidden>
+      <p>Код для входа придёт в бот «Стигмы» в MAX</p>
+      <label class="phone-input"><span>+7</span><input id="max-phone" type="tel" inputmode="numeric" maxlength="18" placeholder="900 123-45-67" autocomplete="tel-national" aria-label="Номер телефона без +7"></label>
+      <div class="stack">
+        <button class="btn btn-max" type="button" data-go="code-max">Получить код в MAX</button>
+        <button class="btn-text" type="button" data-go="start">Назад</button>
+      </div>
+    </div>
+
+    <div class="auth-step" data-step="mail" hidden>
+      <p>Пришлём код на вашу почту</p>
+      <label class="sr-only" for="auth-mail">Электронная почта</label>
+      <input class="input" id="auth-mail" type="email" placeholder="Электронная почта" autocomplete="email" maxlength="254">
+      <div class="stack">
+        <button class="btn btn-gold" type="button" data-go="mail">Получить код</button>
+        <button class="btn-text" type="button" data-go="start">Назад</button>
+      </div>
+    </div>
+
+    <div class="auth-step" data-step="code" hidden>
+      <p data-code-text>Код отправлен</p>
+      <label class="code-box"><input class="code-input" type="text" inputmode="numeric" autocomplete="one-time-code" aria-label="Код подтверждения"><span class="code-cells" aria-hidden="true"></span></label>
+      <p class="code-wait" data-wait></p>
+      <p class="row-links"><button class="btn-text" type="button" data-go="resend" hidden>Отправить ещё раз</button><button class="btn-text" type="button" data-go="switch-max" hidden>Прислать код в MAX</button></p>
+      <p class="row-links"><button class="btn-text" type="button" data-go="back-from-code" data-change>Изменить номер</button></p>
+    </div>
+
+    <div class="auth-step" data-step="new" hidden>
+      <p data-new-lead>Вы у нас впервые. Как вас зовут?</p>
+      <label class="sr-only" for="new-name">Ваше имя</label>
+      <input class="input" id="new-name" type="text" placeholder="Ваше имя" autocomplete="given-name" maxlength="60">
+      <div class="consents">
+        <label class="check"><input type="checkbox" data-c="account"> <span>Даю <a href="consent.html#account" target="_blank">согласие на обработку данных</a> для личного кабинета</span></label>
+        <label class="check"><input type="checkbox" data-c="marketing"> <span>Хочу получать <a href="marketing-consent.html" target="_blank">акции и предложения в MAX</a>, по желанию</span></label>
+      </div>
+      <button class="btn btn-gold" type="button" data-go="create"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg><span data-create-text>Создать кабинет</span></button>
+    </div>
+
+    <p class="notice auth-error" hidden></p>
+    <p class="small auth-send" data-send hidden>После подтверждения заявка уйдёт в салон. Отправляя её, вы даёте <a href="consent.html#booking" target="_blank">согласие на обработку данных</a></p>
+    <span class="demo-flag" data-demo-text>Демо: код придёт в уведомлении сбоку</span>
+  </div>
+
+  <div id="cabinet" hidden>
+    <div class="who">
+      <span class="who-ava" aria-hidden="true" data-ava>А</span>
+      <div class="who-txt"><b data-who>Амина</b><small><span data-phone>+7 928 •••-••-14</span> · <span data-via>вход через MAX</span></small></div>
+      <div class="who-btns">
+        <button class="btn btn-line btn-sm" type="button" data-switch>Другой аккаунт</button>
+        <button class="btn btn-line btn-sm" type="button" data-logout>Выйти</button>
+      </div>
+    </div>
+    <p class="demo-row"><span class="demo-flag">Демо-кабинет. Данные для примера</span></p>
+    <nav class="cab-tabs" aria-label="Разделы кабинета">
+      <button class="tab" type="button" data-pane="overview" aria-pressed="true">Обзор</button>
+      <button class="tab" type="button" data-pane="points" aria-pressed="false">Баллы</button>
+      <button class="tab" type="button" data-pane="orders" aria-pressed="false">Заказы</button>
+      <button class="tab" type="button" data-pane="bookings" aria-pressed="false">Записи</button>
+      <button class="tab" type="button" data-pane="profile" aria-pressed="false">Профиль</button>
+    </nav>
+
+    <section class="pane" id="pane-overview">
+      <div class="overview">
+        <div class="loyal">
+          <div class="loyal-card card-big" aria-label="Карта Стигмы">
+            <div class="lc-top"><img src="assets/logo-gold.webp" alt=""><span>КАРТА СТИГМЫ</span></div>
+            <div class="lc-sum"><small>Ваши баллы</small><span data-count="1138" data-balance>0</span></div>
+            <div class="lc-code"></div>
+          </div>
+        </div>
+        <div class="barcode">
+          <svg data-barcode viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span data-card-no>2000 1138 4378</span>
+          <small>Покажите код на кассе, чтобы получить или списать баллы</small>
+        </div>
+        <div class="tiles">
+          <div class="tile reveal"><small>Можно списать</small><b data-limit-text>до 30%</b><span>суммы покупки баллами</span><button class="btn btn-line btn-sm" type="button" data-go="points">Как это работает</button></div>
+          <div class="tile reveal"><small>Ближайшая запись</small><b>18 декабря, 11:00</b><span>Первичный приём врача</span><button class="btn btn-line btn-sm" type="button" data-go="bookings">Мои записи</button></div>
+          <div class="tile reveal"><small>Заказ SK-1043</small><b>Готов к выдаче</b><span>Ждём вас в салоне</span><button class="btn btn-line btn-sm" type="button" data-go="orders">Мои заказы</button></div>
+        </div>
+        <div class="my-lens" data-my-lens hidden></div>
+      </div>
+    </section>
+
+    <section class="pane" id="pane-points" hidden>
+      <div class="points-head">
+        <p class="eyebrow">На вашем счёте</p>
+        <div class="big"><span data-count="1138">0</span></div>
+        <span>баллов · 1 балл = 1 ₽</span>
+      </div>
+      <div class="rules">
+        <div class="tile"><small>Копите</small><b>За покупки</b><span>В салоне и на сайте</span></div>
+        <div class="tile"><small>Тратьте</small><b data-limit-text>до 30%</b><span>суммы покупки баллами</span></div>
+        <div class="tile"><small>Показывайте</small><b>Штрихкод</b><span>На кассе, и баллы сразу на счёте</span></div>
+      </div>
+      <h3 class="pane-title">История</h3>
+      <div class="hist">
+        <div class="row"><div><b>Покупка в салоне</b><small>7 декабря · линзы ACUVUE OASYS, 2 упаковки</small></div><span class="plus">+140</span></div>
+        <div class="row"><div><b>Оплата баллами</b><small>5 декабря · заказ SK-1043</small></div><span class="minus">−500</span></div>
+        <div class="row"><div><b>Покупка на сайте</b><small>5 декабря · заказ SK-1043</small></div><span class="plus">+398</span></div>
+        <div class="row"><div><b>Покупка на сайте</b><small>14 ноября · заказ SK-1029</small></div><span class="plus">+1 100</span></div>
+      </div>
+    </section>
+
+    <section class="pane" id="pane-orders" hidden>
+      <p class="pane-note">Последние 10 заказов. Статус обновляется, когда салон обработает заказ</p>
+      <div class="orders">
+        <article class="order">
+          <div class="top"><div><b>Заказ SK-1043</b><span>5 декабря</span></div><strong class="amount">7 965 ₽</strong></div>
+          <div class="steps" style="--p:.6667"><span class="bar"></span>
+            <div class="step done"><i>✓</i>Принят</div>
+            <div class="step done"><i>✓</i>Подтверждён</div>
+            <div class="step done"><i>✓</i>Готов к выдаче</div>
+            <div class="step"><i>4</i>Выдан</div>
+          </div>
+          <details class="order-more">
+            <summary>Состав заказа · 3 поз.</summary>
+            <div class="oline"><span>Оправа Vogue VO 5276 W44<small>Размер 53-17</small></span><span>1 шт. · 7 315 ₽</span></div>
+            <p class="rx-line">Правый глаз: SPH −1,25 · CYL −0,50 · AX 90°<br>Левый глаз: SPH −1,00 · CYL −0,25 · AX 85°</p>
+            <div class="oline"><span>Салфетка ZEISS</span><span>1 шт. · 250 ₽</span></div>
+            <div class="oline"><span>Футляр (350)</span><span>1 шт. · 400 ₽</span></div>
+            <div class="oline paid"><span>Оплачено баллами</span><span>−500 ₽</span></div>
+          </details>
+          <p class="deliv">Самовывоз из салона. Оплата при получении</p>
+        </article>
+        <article class="order">
+          <div class="top"><div><b>Заказ SK-1029</b><span>14 ноября</span></div><strong class="amount">22 500 ₽</strong></div>
+          <div class="steps" style="--p:1"><span class="bar"></span>
+            <div class="step done"><i>✓</i>Принят</div>
+            <div class="step done"><i>✓</i>Подтверждён</div>
+            <div class="step done"><i>✓</i>Готов к выдаче</div>
+            <div class="step done"><i>✓</i>Выдан</div>
+          </div>
+          <details class="order-more">
+            <summary>Состав заказа · 1 поз.</summary>
+            <div class="oline"><span>Ray-Ban RB 4171 Erika 622/T3 Polarized<small>Солнцезащитные, размер 54-18</small></span><span>1 шт. · 22 000 ₽</span></div>
+          </details>
+          <p class="deliv">Курьер · Каспийск · ул. Ленина, 12, кв. 4<br>Получатель: Амина · доставка 500 ₽</p>
+        </article>
+      </div>
+      <div class="more-row"><a class="btn btn-gold" href="catalog.html"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>В каталог</a></div>
+    </section>
+
+    <section class="pane" id="pane-bookings" hidden>
+      <div class="upcoming">
+        <div><small>Ближайшая запись</small><b>18 декабря, 11:00 · Первичный приём врача</b></div>
+        <a class="btn btn-line btn-sm" href="tel:+79382015558">Перенести</a>
+      </div>
+      <form class="booking" id="booking" novalidate>
+        <h3>Записаться в салон</h3>
+        <p class="booking-lead">Выберите услугу и удобное время. Администратор позвонит и подтвердит запись</p>
+        <p class="field-label">Услуга</p>
+        <div class="chips" data-chips="kind">
+          <button class="chip" type="button" data-v="doctor" aria-pressed="true">Первичный приём врача<small>от 500 ₽</small></button>
+          <button class="chip" type="button" data-v="child" aria-pressed="false">Проверка зрения ребёнку<small>от 700 ₽</small></button>
+          <button class="chip" type="button" data-v="therapy" aria-pressed="false">Аппаратное лечение (КОЗД)<small>по назначению врача</small></button>
+        </div>
+        <div data-when>
+          <p class="field-label">Удобный день</p>
+          <div class="chips" data-chips="day"></div>
+          <p class="field-label">Удобное время</p>
+          <div class="chips times" data-chips="time"></div>
+          <p class="small">Время по Каспийску</p>
+        </div>
+        <p class="therapy-note" data-therapy hidden>Время занятий подберёт администратор по телефону, с учётом назначения врача</p>
+        <p class="call-to">Позвоним на <b data-phone>+7 928 •••-••-14</b></p>
+        <button class="btn btn-gold" type="submit"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg><span data-submit-text>Отправить заявку</span></button>
+        <p class="notice" hidden></p>
+        <p class="small"><span data-own>Отправляя заявку, вы даёте <a href="consent.html#booking">согласие на обработку данных</a>. </span>Имеются противопоказания. Необходима консультация специалиста.</p>
+      </form>
+      <h3 class="pane-title claims-title">Мои заявки</h3>
+      <div class="claims">
+        <article class="claim"><div><b>Первичный приём врача</b><small>Заявка Z-1047 · 2 декабря</small></div><span class="st-pill st-ok">Подтверждена · 18 декабря, 11:00</span></article>
+        <article class="claim"><div><b>Проверка зрения ребёнку</b><small>Заявка Z-1031 · 20 ноября</small></div><span class="st-pill">Приём состоялся</span></article>
+      </div>
+    </section>
+
+    <section class="pane" id="pane-profile" hidden>
+      <div class="profile">
+        <h3 class="pane-title">Контакты</h3>
+        <div class="row" data-field="name"><div><small>Имя</small><b data-name>Амина</b></div><button class="btn btn-line btn-sm" type="button" data-edit>Изменить</button></div>
+        <div class="row"><div><small>Телефон</small><b data-phone>+7 928 •••-••-14</b></div><span class="ok">Подтверждён</span></div>
+        <div class="row" data-field="email" data-empty="Не подтверждена" data-ok="Подтверждена" data-type="email" data-hint="Ваша почта"><div><small>Почта</small><b data-val>Не подтверждена</b></div><button class="btn btn-line btn-sm" type="button" data-edit>Подтвердить</button></div>
+        <div class="row"><div><small>MAX</small><b>Уведомления о заказах и записях</b></div><span class="ok">Подключён</span></div>
+        <div class="row" data-field="telegram" data-empty="Не указан" data-hint="@username или ссылка t.me"><div><small>Telegram</small><b data-val>Не указан</b></div><button class="btn btn-line btn-sm" type="button" data-edit>Добавить</button></div>
+        <div class="row" data-field="whatsapp" data-empty="Не указан" data-type="tel" data-hint="Номер с кодом страны"><div><small>WhatsApp</small><b data-val>Не указан</b></div><button class="btn btn-line btn-sm" type="button" data-edit>Добавить</button></div>
+        <div class="row" data-field="instagram" data-empty="Не указан" data-hint="@username или ссылка на профиль"><div><small>Instagram</small><b data-val>Не указан</b></div><button class="btn btn-line btn-sm" type="button" data-edit>Добавить</button></div>
+        <p class="small profile-hint">Укажите удобный контакт для связи с салоном</p>
+
+        <h3 class="pane-title">Быстрый вход</h3>
+        <div class="row"><div><small>Яндекс ID</small><b data-ya>Не подключён</b></div><button class="btn btn-line btn-sm" type="button" data-ya-btn>Подключить</button></div>
+
+        <h3 class="pane-title">Персональные предложения</h3>
+        <div class="row"><div><b>Пока нет</b><small>Когда салон назначит вам личную скидку, она появится здесь и сама посчитается при оформлении заказа</small></div></div>
+
+        <h3 class="pane-title">Документы и согласия</h3>
+        <div class="row"><div><small>Акции и предложения в MAX</small><b data-mk>Вы получаете предложения</b></div><button class="btn btn-line btn-sm" type="button" data-mk-btn>Отписаться</button></div>
+        <p class="small profile-hint"><a href="privacy.html">Политика конфиденциальности</a> · <a href="consent.html#account">Согласие на обработку данных</a> · <a href="marketing-consent.html">Согласие на предложения</a></p>
+        <div class="more-row"><button class="btn btn-line" type="button" data-logout>Выйти из кабинета</button></div>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="assets/logo-gold.webp" alt="Стигма Каспийск">
+    <nav aria-label="Разделы сайта">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги центра</a>
+      <!--doctors--><a href="index.html#doctors">Врачи</a><!--/doctors-->
+      <a href="kids.html">Детям</a>
+      <a href="index.html#about">О нас</a>
+      <a href="delivery.html">Доставка</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="account.html">Личный кабинет</a>
+    </nav>
+    <nav class="docs" aria-label="Документы">
+      <a href="terms.html">Условия покупки и возврата</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку данных</a>
+    </nav>
+    <p>«Стигма Каспийск», центр охраны зрения · Каспийск, ул. Магомедали Магомеджанова, 3 · <a href="tel:+79382015558">+7 938 201-55-58</a></p>
+    <p>Клиентам: <a href="mailto:info@stigma-kaspiysk.ru">info@stigma-kaspiysk.ru</a> · Поставщикам: <a href="mailto:b2b@stigma-kaspiysk.ru">b2b@stigma-kaspiysk.ru</a></p>
+    <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+    <p><b>Пример сайта.</b> Заказы, записи и коды никуда не отправляются</p>
+  </div>
+</footer>
+
+<div class="fab" data-fab>
+  <nav class="fab-menu" id="fab-menu" aria-label="Связаться с салоном">
+    <a href="tel:+79382015558"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Телефон</a>
+    <a href="mailto:info@stigma-kaspiysk.ru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Почта</a>
+  </nav>
+  <button class="fab-btn" type="button" aria-expanded="false" aria-controls="fab-menu" aria-label="Связаться с салоном">
+    <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+    <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <span>Связаться</span>
+  </button>
+</div>
+
+<script src="assets/catalog-data.js?v=f8df665b"></script>
+<script src="assets/lens-picker.js?v=2c512f16"></script>
+<script src="assets/toast.js?v=b6e6b8da"></script>
+<script src="assets/shop.js?v=4c383ebb"></script>
+<script src="assets/site.js?v=e37109a5"></script>
+<script src="assets/account.js?v=42990bb7"></script>
+<script src="assets/newyear.js?v=506567d5"></script>
+</body>
+</html>
