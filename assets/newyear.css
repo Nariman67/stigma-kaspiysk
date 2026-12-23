@@ -1,0 +1,75 @@
+/* Новогодний слой. Работает, только пока на <html> стоит data-season="newyear".
+   После праздников слой выключается сам (см. site.js), основной дизайн остаётся. */
+/* Прячем вне праздников. В праздники правила нет: каждый элемент держит свою раскладку (кнопка остаётся flex, текст по центру) */
+html:not([data-season="newyear"]) .ny-only{display:none}
+[data-season="newyear"] .plain-only{display:none}
+
+/* Снег */
+#snow{position:fixed;left:0;top:0;width:100%;height:100vh;pointer-events:none;z-index:60}
+
+/* Гирлянда под шапкой */
+.garland{position:absolute;left:0;right:0;bottom:-16px;height:30px;pointer-events:none;z-index:2}
+.garland svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.garland path{fill:none;stroke:#6E5A33;stroke-width:1.2;opacity:.55}
+/* Лампочка: цоколь и колба с ореолом. Мигает только прозрачностью, это не нагружает телефон */
+.garland .gb{position:absolute;width:9px;height:16px;margin-left:-4.5px;animation:twinkle 2.4s ease-in-out infinite}
+.garland .gb::before{content:"";position:absolute;left:2px;top:0;width:5px;height:4px;border-radius:1px;background:#6E5A33}
+.garland .gb::after{content:"";position:absolute;left:0;top:3px;width:9px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 6px 1px rgba(255,214,120,.95)}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* Зеркальные ветки ели и шары по краям первого экрана */
+.hero-deco{--u:calc(min(260px,22vw) / 260);position:absolute;top:0;width:min(260px,22vw);aspect-ratio:260/300;pointer-events:none;z-index:0}
+@supports (width:1cqw){.hero-deco{container-type:inline-size;--u:calc(100cqw / 260)}}
+.hero-deco.left{left:0}
+.hero-deco.right{right:0;transform:scaleX(-1)}
+.hero-deco svg{width:100%;height:auto}
+.hero .slides,.hero .hero-controls{position:relative}
+/* Шары на ветке: отдельные элементы поверх иголок, качаются через transform */
+.hero-deco .bb{position:absolute;left:calc((var(--x) - var(--r)) * var(--u));top:calc(var(--y) * var(--u));width:calc(var(--r) * 2 * var(--u));height:calc((var(--len) + var(--r) * 2) * var(--u));transform-origin:50% 0;animation:swing 4.5s ease-in-out infinite}
+.hero-deco .bb::before{content:"";position:absolute;left:0;right:0;top:0;height:calc((var(--len) + 2) * var(--u));
+  background:linear-gradient(#8A6424,#8A6424) 50% 100%/calc(var(--r) * .7 * var(--u)) calc(6 * var(--u)) no-repeat,linear-gradient(#8A6424,#8A6424) 50% 0/max(1px,calc(1.2 * var(--u))) 100% no-repeat}
+.hero-deco .bb::after{content:"";position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(11% 11% at 32.5% 32.5%,rgba(255,248,225,.85) 96%,transparent),radial-gradient(80% 80% at 35% 30%,#FFF3CF,#D9B262 45%,#8A6424)}
+.hero-deco .bb.b2{animation-duration:5.2s;animation-delay:-1.4s}
+.hero-deco .bb.b3{animation-duration:3.9s;animation-delay:-2.2s}
+.hero.off .bb,.hero.off .ornament,.slide:not(.is-active) .ornament{animation-play-state:paused}
+@keyframes swing{0%,100%{transform:rotate(6deg)}50%{transform:rotate(-6deg)}}
+
+/* Знак салона висит над товаром, как ёлочная игрушка */
+.ornament{position:absolute;top:-34px;left:50%;width:74px;margin-left:-37px;transform-origin:50% 0;animation:swing 4s ease-in-out infinite;z-index:2}
+.ornament::before{content:"";display:block;width:1.5px;height:34px;margin:0 auto;background:linear-gradient(var(--gold-deep),var(--gold))}
+.ornament span{display:grid;place-items:center;width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF6DA,#E6CB85 40%,#B78C3E 75%,#8A6424);box-shadow:0 10px 24px -8px rgba(110,78,22,.7)}
+.ornament img{width:44px;filter:brightness(.35) sepia(.5)}
+
+/* Шар качается над карточкой при наведении */
+[data-season="newyear"] .card::before,[data-season="newyear"] .cat::before,[data-season="newyear"] .app::before,[data-season="newyear"] .sv::before,[data-season="newyear"] .step-card::before{
+  content:"";position:absolute;top:-2px;left:50%;width:26px;height:46px;margin-left:-13px;z-index:3;pointer-events:none;
+  background:
+    radial-gradient(circle at 40% 35%,#FFF3CF 0 2px,transparent 3px) 0 20px/26px 26px no-repeat,
+    radial-gradient(circle,#D8B464 0 11px,#A57A30 12px,transparent 13px) 0 20px/26px 26px no-repeat,
+    linear-gradient(var(--gold-deep),var(--gold-deep)) 12px 0/1.5px 22px no-repeat;
+  transform-origin:50% 0;transform:translateY(-30px) scale(.6);opacity:0;transition:opacity .25s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+[data-season="newyear"] .card:hover::before,[data-season="newyear"] .cat:hover::before,[data-season="newyear"] .app:hover::before,[data-season="newyear"] .sv:hover::before,[data-season="newyear"] .step-card:hover::before{opacity:1;transform:translateY(-14px);animation:swing 1.6s .45s ease-in-out infinite}
+
+/* Искры при наведении на кнопку */
+.spark{position:absolute;width:var(--s,8px);height:var(--s,8px);pointer-events:none;z-index:3;left:var(--x);top:var(--y);
+  background:radial-gradient(circle,#FFF8E1 0 30%,rgba(255,224,150,.9) 31% 45%,transparent 60%);
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  animation:spark .75s ease-out forwards}
+@keyframes spark{from{transform:translate(0,0) scale(.4) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(1.2) rotate(140deg);opacity:0}}
+
+/* Иней на краях первого экрана */
+[data-season="newyear"] .hero::after{content:"";position:absolute;inset:auto 0 0;height:90px;pointer-events:none;
+  background:radial-gradient(60% 100% at 50% 100%,rgba(255,255,255,.9),transparent 70%)}
+
+@media (max-width:720px){
+  .hero-deco{width:92px;opacity:.9}
+  [data-season="newyear"] .hero{padding-top:56px}
+  .ornament{width:56px;margin-left:-28px;top:-26px}
+  .ornament::before{height:26px}
+  .ornament span{width:56px;height:56px}
+  .ornament img{width:34px}
+  .garland{bottom:-12px;height:22px}
+  .garland .gb{scale:.78}
+}
+@media (prefers-reduced-motion:reduce){#snow{display:none}}
