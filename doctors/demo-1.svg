@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Рисунок врача вместо фото">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".36" r=".8"><stop offset="0" stop-color="#FFFDF8"/><stop offset=".55" stop-color="#F3E6CB"/><stop offset="1" stop-color="#E2CB9A"/></radialGradient>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#F6D5BB"/><stop offset="1" stop-color="#E5B595"/></linearGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CF9A78"/><stop offset=".6" stop-color="#E8BC9D"/></linearGradient>
+    <linearGradient id="hair" x1=".15" y1="0" x2=".85" y2="1"><stop offset="0" stop-color="#6A4631"/><stop offset="1" stop-color="#33211A"/></linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9E4DA"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6CB85"/><stop offset="1" stop-color="#A37A30"/></linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <g fill="none" stroke="#B78C3E" opacity=".2"><circle cx="300" cy="290" r="210"/><circle cx="300" cy="290" r="262"/><circle cx="300" cy="290" r="320"/></g>
+  <!-- волосы сзади -->
+  <circle cx="300" cy="112" r="50" fill="url(#hair)"/>
+  <path d="M262 92c18-22 58-24 78-2" fill="none" stroke="#8A6147" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M203 286c-14-104 30-158 97-158s111 54 97 158c-2 12-6 20-12 24H215c-6-4-10-12-12-24z" fill="url(#hair)"/>
+  <!-- шея и халат -->
+  <path d="M256 372h88v74c0 34-88 34-88 0z" fill="url(#neck)"/>
+  <path d="M60 720c4-128 40-206 112-232l84-34c16 46 72 46 88 0l84 34c72 26 108 104 112 232z" fill="url(#coat)"/>
+  <path d="M256 452l44 106 44-106c-14 34-74 34-88 0z" fill="#1F3A2F"/>
+  <path d="M256 450l-30 14 10 92 64 108 2-104zM344 450l30 14-10 92-64 108-2-104z" fill="#FFFFFF" stroke="#DCD3C2" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M300 660v60" stroke="#DCD3C2" stroke-width="3"/>
+  <path d="M150 560c-8 48-10 100-8 160M450 560c8 48 10 100 8 160" fill="none" stroke="#D9CFBD" stroke-width="3" stroke-linecap="round"/>
+  <path d="M374 600h66v62a8 8 0 0 1-8 8h-50a8 8 0 0 1-8-8z" fill="#F7F3EA" stroke="#DCD3C2" stroke-width="2.500"/>
+  <path d="M392 582v44" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/><path d="M408 588v38" stroke="#1F3A2F" stroke-width="6" stroke-linecap="round"/>
+  <!-- лицо -->
+  <ellipse cx="212" cy="288" rx="15" ry="24" fill="#E3B292"/><ellipse cx="388" cy="288" rx="15" ry="24" fill="#DDA986"/>
+  <path d="M214 262c0-66 34-100 86-100s86 34 86 100c0 76-40 134-86 134s-86-58-86-134z" fill="url(#skin)"/>
+  <path d="M208 274c-6-74 32-124 96-124 60 0 94 46 88 122-12-40-34-66-62-80-26 22-84 26-104 34-10 12-16 28-18 48z" fill="url(#hair)"/>
+  <path d="M240 178c26-18 66-20 90-4" fill="none" stroke="#8A6147" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <g fill="#E79C82" opacity=".3"><ellipse cx="244" cy="322" rx="17" ry="10"/><ellipse cx="356" cy="322" rx="17" ry="10"/></g>
+  <g fill="none" stroke="#4A3024" stroke-width="5.500" stroke-linecap="round"><path d="M240 250c10-8 26-9 38-3M322 247c12-6 28-5 38 3"/></g>
+  <g fill="#2E221C"><ellipse cx="260" cy="284" rx="7" ry="9"/><ellipse cx="340" cy="284" rx="7" ry="9"/></g><g fill="#fff"><circle cx="262.500" cy="281" r="2.400"/><circle cx="342.500" cy="281" r="2.400"/></g>
+  <path d="M300 290c-2 14-8 24-6 30 2 4 8 5 13 3" fill="none" stroke="#C98F6E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M272 348c16 15 40 15 56 0" fill="none" stroke="#B5614B" stroke-width="5.500" stroke-linecap="round"/>
+  <!-- очки -->
+  <g fill="#fff" fill-opacity=".16" stroke="url(#gold)" stroke-width="5.500"><rect x="226" y="260" width="64" height="52" rx="24"/><rect x="310" y="260" width="64" height="52" rx="24"/></g>
+  <path d="M290 280c6-6 14-6 20 0M226 280l-14-4M374 280l14-4" fill="none" stroke="url(#gold)" stroke-width="5.500" stroke-linecap="round"/>
+</svg>
