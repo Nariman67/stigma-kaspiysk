@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ru" data-season="newyear">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBF7EF">
+<title>Стигма Каспийск — центр охраны зрения</title>
+<meta name="description" content="Стигма Каспийск — центр охраны зрения. Проверка зрения, подбор очков и линз. Каспийск, ул. Магомедали Магомеджанова, 3. Ежедневно с 09:00 до 19:00.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Стигма Каспийск">
+<meta property="og:title" content="Стигма Каспийск — центр охраны зрения">
+<meta property="og:description" content="Стигма Каспийск — центр охраны зрения. Проверка зрения, подбор очков и линз. Каспийск, ул. Магомедали Магомеджанова, 3. Ежедневно с 09:00 до 19:00.">
+<meta property="og:url" content="https://nariman67.github.io/stigma-kaspiysk/">
+<meta property="og:image" content="https://nariman67.github.io/stigma-kaspiysk/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Очки на молочном фоне и знак Стигмы">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=new Date(),m=d.getMonth(),q=new URLSearchParams(location.search).get('season'),s;try{if(q)sessionStorage.setItem('season',q);s=sessionStorage.getItem('season')}catch(e){s=q}document.documentElement.dataset.season=s==='plain'||s==='newyear'?s:(m===11||(m===0&&d.getDate()<=14)?'newyear':'plain')})()</script>
+<link rel="icon" type="image/png" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css?v=d89ebc32">
+<link rel="stylesheet" href="assets/pages.css?v=de5ed5ed">
+<link rel="stylesheet" href="assets/newyear.css?v=0f8ca583">
+</head>
+<body>
+<canvas id="snow" class="ny-only" aria-hidden="true"></canvas>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>Каспийск · ежедневно 09:00–19:00</span>
+    <span class="ny-count" data-ny></span>
+    <a href="tel:+79382015558">+7 938 201-55-58</a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <div class="m-left">
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <button class="icon-btn" type="button" data-search aria-label="Поиск по каталогу">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+    <nav class="nav nav-left" id="main-nav" aria-label="Разделы">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги центра</a>
+      <a href="index.html#doctors">Врачи</a>
+      <a href="kids.html">Детям</a>
+      <a href="index.html#about">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Стигма Каспийск, центр охраны зрения, на главную">
+      <img src="assets/logo-gold.webp" width="62" height="43" alt="">
+      <span><b>СТИГМА</b><br><small>ЦЕНТР ОХРАНЫ ЗРЕНИЯ</small></span>
+    </a>
+    <div class="nav nav-right">
+      <button class="icon-btn" type="button" data-search aria-label="Поиск по каталогу">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="pill acc ym-hide-content" href="account.html" data-acc aria-label="Личный кабинет">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="acc-ava" data-acc-ava aria-hidden="true"></span><span class="label" data-acc-name>Кабинет</span>
+      </a>
+      <a class="pill bag" href="catalog.html?bag=1" data-bag aria-label="Корзина">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="label">Корзина</span><span class="pill-count">0</span>
+      </a>
+    </div>
+  </div>
+  <div class="wrap search-bar">
+    <form action="catalog.html" role="search">
+      <label class="sr-only" for="q">Поиск по каталогу</label>
+      <input class="ym-disable-keys" id="q" name="q" type="search" placeholder="Оправа, линзы, бренд" autocomplete="off">
+      <button type="submit">Найти</button>
+    </form>
+  </div>
+  <nav class="catnav" aria-label="Каталог">
+    <a href="catalog.html#frames">Оправы</a>
+    <a href="catalog.html#sun">Солнцезащитные</a>
+    <a href="catalog.html#contacts">Контактные линзы</a>
+    <a href="catalog.html#lenses">Очковые линзы</a>
+    <a href="catalog.html#accessories">Аксессуары</a>
+    <a href="catalog.html#gifts" class="ny-only">✦ Подарки</a>
+  </nav>
+  <div class="garland ny-only" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+<section class="hero" aria-roledescription="карусель" aria-label="Предложения центра">
+    <div class="hero-deco left ny-only" aria-hidden="true"></div>
+  <div class="hero-deco right ny-only" aria-hidden="true"></div>
+    <div class="slides">
+      <article class="slide is-active">
+        <p class="eyebrow"><span class="ny-only">Новый год в «Стигме»</span><span class="plain-only">Стигма Каспийск</span></p>
+        <h1><span class="ny-only">Очки, которые хочется подарить</span><span class="plain-only">Ваши очки на каждый день</span></h1>
+        <p class="lead">Ray-Ban, Vogue, Armani Exchange. Подберём оправу и линзы в салоне.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold ny-only" href="#gifts"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>Выбрать подарок</a>
+          <a class="btn btn-gold plain-only" href="catalog.html#sun">Выбрать очки</a>
+          <a class="btn btn-line" href="account.html#booking-doctor">Записаться на проверку</a>
+        </div>
+        <div class="stage">
+          <div class="halo"></div><div class="ring"></div>
+          <div class="ornament ny-only" aria-hidden="true"><span><img src="assets/logo-gold.webp" alt="" width="44" height="31"></span></div>
+          <img class="product" src="shop/thumbs/805289467052-0.webp" srcset="shop/thumbs/805289467052-0.webp 560w, shop/images/805289467052-0.webp 960w" sizes="(max-width:720px) 92vw, 620px" width="960" height="490" fetchpriority="high" decoding="async" alt="Солнцезащитные очки Ray-Ban Aviator">
+        </div>
+      </article>
+
+      <article class="slide">
+        <p class="eyebrow">В центре охраны зрения</p>
+        <h2>Проверка зрения детям</h2>
+        <div class="cta-row"><a class="btn btn-gold" href="account.html#booking-child">Записаться</a></div>
+        <p class="terms">Имеются противопоказания. Необходима консультация специалиста.</p>
+        <div class="stage photo"><div class="arch"><img data-src="promo-images/child-640.webp" width="640" height="480" decoding="async" alt="Врач проверяет зрение ребёнка"></div></div>
+      </article>
+
+      <article class="slide">
+        <p class="eyebrow">При покупке на сайте</p>
+        <h2>−5% на медицинские оправы</h2>
+        <div class="cta-row"><a class="btn btn-gold" href="catalog.html#frames">Выбрать оправу</a></div>
+        <div class="stage"><div class="halo"></div><div class="ring"></div><img class="product" data-src="shop/thumbs/8053672463316-0.webp" width="960" height="490" decoding="async" alt="Медицинская оправа Armani Exchange"></div>
+      </article>
+
+      <article class="slide">
+        <p class="eyebrow">Забота о вашем зрении</p>
+        <h2>Повторный приём</h2>
+        <p class="lead">Бесплатно в течение 30 дней</p>
+        <div class="cta-row"><a class="btn btn-gold" href="account.html#booking-doctor">Записаться на приём</a></div>
+        <p class="terms">Проверка зрения с подбором рецепта на обычные очки бесплатно при заказе очков у нас</p>
+        <div class="stage photo"><div class="arch"><img data-src="promo-images/adult-640.webp" width="640" height="427" decoding="async" alt="Врач и пациент в центре охраны зрения"></div></div>
+      </article>
+
+      <article class="slide">
+        <p class="eyebrow">Занятия по назначению врача</p>
+        <h2>Кабинет охраны зрения детей</h2>
+        <p class="lead">Аппаратное лечение для детей</p>
+        <div class="cta-row"><a class="btn btn-gold" href="account.html#booking-therapy">Записаться</a></div>
+        <p class="terms">Имеются противопоказания. Необходима консультация специалиста.</p>
+        <div class="stage photo"><div class="arch"><img data-src="promo-images/vizotronik-approved-640.webp" width="640" height="480" decoding="async" alt="Ребёнок на занятии с Визотроником"></div></div>
+      </article>
+    </div>
+    <div class="hero-controls">
+      <button class="arrow prev" type="button" aria-label="Предыдущее предложение"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="dots"></div>
+      <button class="arrow next" type="button" aria-label="Следующее предложение"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <div class="wrap salon">
+    <span><span class="star">★</span> 4,9 на 2ГИС</span><span class="dot"></span>
+    <a href="https://yandex.ru/maps/org/stigma/156972805048/">ул. Магомедали Магомеджанова, 3</a><span class="dot"></span>
+    <span>Ежедневно 09:00–19:00</span><span class="dot"></span>
+    <a href="tel:+79382015558">+7 938 201-55-58</a>
+  </div>
+
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Каталог</p><h2>Всё для зрения в одном месте</h2></div>
+      <div class="cats">
+        <a class="cat reveal" href="catalog.html#frames"><div class="pic"><img src="shop/thumbs/8053672463316-0.webp" alt="" loading="lazy" decoding="async" width="520" height="325"></div><h3>Оправы</h3><span data-min="frames"></span></a>
+        <a class="cat reveal" href="catalog.html#sun"><div class="pic"><img src="shop/thumbs/8053672882278-0.webp" alt="" loading="lazy" decoding="async" width="520" height="325"></div><h3>Солнцезащитные</h3><span data-min="sun"></span></a>
+        <a class="cat reveal" href="catalog.html#contacts"><div class="pic"><img src="shop/thumbs/acuvue-oasys-6.webp" alt="" loading="lazy" decoding="async" width="520" height="325"></div><h3>Контактные линзы</h3><span data-min="contacts"></span></a>
+        <a class="cat reveal" href="catalog.html#lenses"><div class="pic"><img class="cover" src="lens.webp" alt="" loading="lazy" decoding="async"></div><h3>Очковые линзы</h3><span data-min="lenses"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream" id="gifts">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow"><span class="ny-only">Подарки к Новому году</span><span class="plain-only">Выбор салона</span></p><h2>Наши предложения</h2><p>Цены как в салоне</p></div>
+      <div class="grid" data-picks="805289467052,8053672882278,8056597142526,8056597932035,8053672357981,8053672463316,8056597062565,NAO3042248" data-btn="Посмотреть"></div>
+      <div class="more-row"><a class="btn btn-line" href="catalog.html">Весь каталог</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Услуги центра</p><h2>Забота о зрении</h2></div>
+      <div class="services">
+        <div class="service reveal">
+          <div class="arch"><img src="promo-images/adult-640.webp" alt="Приём у врача" loading="lazy" decoding="async" width="640" height="427"></div>
+          <h3>Повторный приём</h3><p>Бесплатно в течение 30 дней. Рецепт на обычные очки бесплатно при заказе очков у нас</p>
+          <a class="btn btn-gold btn-sm" href="account.html#booking-doctor">Записаться</a>
+        </div>
+        <div class="service reveal">
+          <div class="arch"><img src="promo-images/child-640.webp" alt="Проверка зрения ребёнку" loading="lazy" decoding="async" width="640" height="480"></div>
+          <h3>Проверка зрения детям</h3><p>Скрининг и обследование зрения ребёнка</p>
+          <a class="btn btn-gold btn-sm" href="account.html#booking-child">Записаться</a>
+        </div>
+        <div class="service reveal">
+          <div class="arch"><img src="promo-images/vizotronik-approved-640.webp" alt="Кабинет охраны зрения детей" loading="lazy" decoding="async" width="640" height="480"></div>
+          <h3>Кабинет охраны зрения</h3><p>12 аппаратов для занятий по назначению врача</p>
+          <a class="btn btn-gold btn-sm" href="services.html#therapy">Смотреть аппараты</a>
+        </div>
+      </div>
+      <p class="note">Имеются противопоказания. Необходима консультация специалиста.</p>
+    </div>
+  </section>
+
+  <section class="section cream" id="about">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">О нас</p><h2>Центр охраны зрения</h2><p>Помогаем взрослым и детям заботиться о зрении</p></div>
+      <div class="main-services about">
+        <div class="sv reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Проверка зрения и наблюдение</h3><p>Офтальмолог проводит обследование, объясняет результаты и даёт рекомендации</p></div>
+        <div class="sv reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10.5" r="1.9"/><circle cx="15" cy="10.5" r="1.9"/><path d="M10.9 10.5h2.2M9 15.4c1.7 1.4 4.3 1.4 6 0"/></svg></span><h3>Зрение детей</h3><p>По назначению врача проводим аппаратное лечение и подбираем линзы для контроля близорукости</p></div>
+        <div class="sv reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="13" r="3.6"/><circle cx="17.5" cy="13" r="3.6"/><path d="M10.1 12.6c1.2-.9 2.6-.9 3.8 0M2.9 12.4 2 9M21.1 12.4 22 9"/></svg></span><h3>Очки и контактные линзы</h3><p>Подбираем оправы и линзы. Показываем, как ухаживать за контактными линзами</p></div>
+        <div class="sv reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span><h3>Своя мастерская</h3><p>Изготавливаем очки по рецепту, регулируем оправы и делаем мелкий ремонт</p></div>
+      </div>
+      <div class="more-row"><a class="btn btn-gold" href="services.html"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>Услуги центра</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="doctors">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Наши врачи</p><h2>Кто проверит ваше зрение</h2></div>
+      <div class="docs-row">
+        <article class="doc reveal">
+          <button class="doc-photo" type="button" data-doctor="doctor-1" aria-label="Посмотреть крупно: Врач-офтальмолог"><img src="doctors/demo-1.svg" alt="Рисунок вместо фото врача" loading="lazy" decoding="async" width="600" height="720"><span class="doc-soon">Фото скоро</span><span class="doc-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button>
+          <h3>Врач-офтальмолог</h3><p>Приём по записи</p>
+          <a class="btn btn-gold btn-sm" href="account.html#booking-doctor">Записаться</a>
+        </article><article class="doc reveal">
+          <button class="doc-photo" type="button" data-doctor="doctor-2" aria-label="Посмотреть крупно: Врач-офтальмолог"><img src="doctors/demo-2.svg" alt="Рисунок вместо фото врача" loading="lazy" decoding="async" width="600" height="720"><span class="doc-soon">Фото скоро</span><span class="doc-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button>
+          <h3>Врач-офтальмолог</h3><p>Приём по записи</p>
+          <a class="btn btn-gold btn-sm" href="account.html#booking-doctor">Записаться</a>
+        </article>
+      </div>
+      <p class="note">Имеются противопоказания. Необходима консультация специалиста.</p>
+    </div>
+    <dialog class="doc-win" id="doctor-1" aria-label="Врач-офтальмолог">
+      <form method="dialog"><button class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+      <img src="doctors/demo-1.svg" alt="Рисунок вместо фото врача" loading="lazy" decoding="async" width="600" height="720">
+      <div class="doc-txt"><h3>Врач-офтальмолог</h3><p>Приём по записи</p><p class="doc-wait">Скоро расскажем о враче подробнее</p><a class="btn btn-gold" href="account.html#booking-doctor"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>Записаться</a></div>
+    </dialog><dialog class="doc-win" id="doctor-2" aria-label="Врач-офтальмолог">
+      <form method="dialog"><button class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+      <img src="doctors/demo-2.svg" alt="Рисунок вместо фото врача" loading="lazy" decoding="async" width="600" height="720">
+      <div class="doc-txt"><h3>Врач-офтальмолог</h3><p>Приём по записи</p><p class="doc-wait">Скоро расскажем о враче подробнее</p><a class="btn btn-gold" href="account.html#booking-doctor"><svg class="flake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>Записаться</a></div>
+    </dialog>
+  </section>
+
+  <!--demo--><section class="section cream" id="points">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Личный кабинет</p><h2>Баллы «Стигмы»</h2></div>
+      <div class="points">
+        <div class="facts left">
+          <div class="fact reveal"><b>Копите</b><span>За покупки в салоне и на сайте</span></div>
+          <div class="fact reveal"><b>Смотрите</b><span>Баланс и историю в кабинете</span></div>
+        </div>
+        <div class="loyal reveal">
+          <div class="loyal-card" aria-label="Карта Стигмы">
+            <div class="lc-top"><img src="assets/logo-gold.webp" alt="" width="52" height="36"><span>КАРТА СТИГМЫ</span></div>
+            <div class="lc-sum"><small>Ваши баллы</small><span data-count="1000">0</span></div>
+            <div class="lc-code"></div>
+          </div>
+          <a class="btn btn-gold" href="account.html#points">Открыть кабинет</a>
+        </div>
+        <div class="facts right">
+          <div class="fact reveal"><b>Тратьте</b><span>Оплачивайте баллами часть покупки</span></div>
+          <div class="fact reveal"><b>Не теряйте</b><span>Карта всегда в телефоне</span></div>
+        </div>
+      </div>
+    </div>
+  </section><!--/demo-->
+
+  <div class="wrap brands" aria-label="Бренды в салоне">
+    <span>Ray-Ban</span><span>Vogue</span><span>Armani Exchange</span><span>ZEISS</span><span>ACUVUE</span><span>Nano Vista</span>
+  </div>
+
+  <section class="section cream" id="contacts">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Контакты</p><h2>Как нас найти</h2></div>
+      <div class="contacts">
+        <div class="contact reveal"><h3>Адрес</h3><p>Каспийск, ул. Магомедали Магомеджанова, 3</p><a class="btn btn-line btn-sm" href="https://yandex.ru/maps/org/stigma/156972805048/">Построить маршрут</a></div>
+        <div class="contact reveal"><h3>Часы работы</h3><p>Ежедневно, <span>09:00–19:00</span></p><a class="btn btn-gold btn-sm" href="account.html#booking-doctor">Записаться</a></div>
+        <div class="contact reveal"><h3>Клиентам</h3><p><a href="mailto:info@stigma-kaspiysk.ru">info@<wbr><span>stigma-kaspiysk.ru</span></a></p><a class="btn btn-line btn-sm" href="tel:+79382015558">+7 938 201-55-58</a></div>
+      </div>
+      <p class="note">Поставщикам: <a href="mailto:b2b@stigma-kaspiysk.ru">b2b@stigma-kaspiysk.ru</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="assets/logo-gold.webp" alt="Стигма Каспийск">
+    <nav aria-label="Разделы сайта">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги центра</a>
+      <!--doctors--><a href="index.html#doctors">Врачи</a><!--/doctors-->
+      <a href="kids.html">Детям</a>
+      <a href="index.html#about">О нас</a>
+      <a href="delivery.html">Доставка</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="account.html">Личный кабинет</a>
+    </nav>
+    <nav class="docs" aria-label="Документы">
+      <a href="terms.html">Условия покупки и возврата</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку данных</a>
+    </nav>
+    <p>«Стигма Каспийск», центр охраны зрения · Каспийск, ул. Магомедали Магомеджанова, 3 · <a href="tel:+79382015558">+7 938 201-55-58</a></p>
+    <p>Клиентам: <a href="mailto:info@stigma-kaspiysk.ru">info@stigma-kaspiysk.ru</a> · Поставщикам: <a href="mailto:b2b@stigma-kaspiysk.ru">b2b@stigma-kaspiysk.ru</a></p>
+    <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+    <p><b>Пример сайта.</b> Заказы, записи и коды никуда не отправляются</p>
+  </div>
+</footer>
+
+<div class="fab" data-fab>
+  <nav class="fab-menu" id="fab-menu" aria-label="Связаться с салоном">
+    <a href="tel:+79382015558"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Телефон</a>
+    <a href="mailto:info@stigma-kaspiysk.ru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Почта</a>
+  </nav>
+  <button class="fab-btn" type="button" aria-expanded="false" aria-controls="fab-menu" aria-label="Связаться с салоном">
+    <svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+    <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <span>Связаться</span>
+  </button>
+</div>
+
+<script src="assets/catalog-data.js?v=f8df665b"></script>
+<script src="assets/lens-picker.js?v=2c512f16"></script>
+<script src="assets/toast.js?v=b6e6b8da"></script>
+<script src="assets/shop.js?v=4c383ebb"></script>
+<script src="assets/site.js?v=e37109a5"></script>
+<script src="assets/newyear.js?v=506567d5"></script>
+</body>
+</html>
